@@ -1,0 +1,8 @@
+-- Optional demo seed. Create Auth users first via Supabase Auth dashboard, then substitute IDs below.
+-- This file intentionally uses symbolic UUID placeholders: do not run until replaced with real auth.users IDs.
+-- Required seed sequence:
+-- 1) Insert profiles matching auth.users.
+-- 2) Insert one study_group and group_members (lecturer, leader, members).
+-- 3) Insert project, main_tasks, campus_milestones and subtask rows.
+-- 4) Add task_dependencies as needed.
+-- See README for the role/email list used by browser-only demo mode.
