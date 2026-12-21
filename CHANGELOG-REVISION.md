@@ -28,3 +28,16 @@
 
 - `node scripts/check-syntax.cjs` passed for all listed TS/TSX source files.
 - A full Next.js build and TypeScript typecheck could not be run in this environment because project dependencies are not installed. Run `npm.cmd install`, then `npm.cmd run typecheck` and `npm.cmd run build` locally.
+
+## Login refinement — 21 Dec 2026
+- Replaced the static `WELCOME BACK` label with `SELAMAT DATANG, [nama depan]`, resolved from the account email entered on the login screen.
+- Added a password visibility toggle with accessible show/hide labels.
+- Added a `Lupa password?` dialog explaining the secure recovery policy: admins must not reveal existing passwords; users should request a reset.
+- Clarified that automated email recovery requires production Supabase Auth integration. The current demo dialog is informational and does not send a real reset email.
+
+
+## Revision 3 — Akses progres berbobot untuk Ketua Kelompok
+- Menambahkan izin `reports` untuk role Ketua Kelompok.
+- Menambahkan menu `Laporan Progres` pada sidebar Ketua Kelompok.
+- Membatasi data laporan Ketua Kelompok pada kelompoknya sendiri.
+- Menggunakan cakupan data laporan yang sama untuk perhitungan progres berbobot di dashboard.
